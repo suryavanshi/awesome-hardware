@@ -43,6 +43,7 @@ List of Hardware and Circuit Design Resources
 
 ## Communities and Lists
 
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Bilingual index of robotics hardware, components, and software.
 - Open Hardware Materials - Curated list by Delft University[1]
 - Awesome Hardware Description Languages - List of HDL resources[1]
 - ASIC Resources - Curated list of ASIC design resources[1]
